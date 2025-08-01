@@ -1,0 +1,12 @@
+body.Dark{
+    background-color: black;
+    color: white;
+}
+button{
+    display: block;
+    margin: 5px;
+}
+.textEntry{
+    margin-top: 12px;
+    margin-bottom: 15px;
+}
