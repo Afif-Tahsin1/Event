@@ -1,0 +1,14 @@
+button{
+    background-color: aqua;
+    color: blue;
+    padding: 20px;
+    font-size: 15px;
+    cursor: pointer;
+}
+button:hover{
+    background-color: rgb(72, 166, 166);
+}
+button:active{
+    padding: 15px;
+    font-size: 10px;
+}
